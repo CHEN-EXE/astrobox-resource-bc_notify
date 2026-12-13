@@ -5,13 +5,13 @@
     "name": "bc_notify",
     "description": "与 BandClass 快应用V3版本通过文件桥连接实现上下课自动唤醒振动提醒功能。完全免费\n| 支持9Pro，10Pro\n| 因Canopus 在各手环的情况不同，我仅在9Pro测试正常，10Pro可能有一点问题，如果遇到问题请立即评论区联系我，我将尽快修复\n| 请同步更新 BandClass V3.0.0\n| 交流群：1137539957",
     "preview": [
-      "media/bcnotify0.png",
+      "media/bcnor0.png",
       "media/chaos-shot-6b1d4630-00000001.png",
       "media/chaos-shot-6b1c08be-000000101.bmp",
-      "media/bcnotfiy1.png"
+      "media/bcnot1.png"
     ],
     "icon": "media/logo (2).png",
-    "cover": "media/bcnotify0.png",
+    "cover": "media/bcnor0.png",
     "author": [
       {
         "name": "qyhOH",
