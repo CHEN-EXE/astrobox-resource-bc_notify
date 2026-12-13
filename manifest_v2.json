@@ -22,9 +22,15 @@
   "links": [],
   "downloads": {
     "xmb9p": {
-      "version": "1.0.0",
-      "file_name": "downloads/bc_notify-1.0.0（5）.canopus",
-      "versionCode": 1,
+      "version": "1.2.0",
+      "file_name": "downloads/bc_notify-1.2.0（3）.canopus",
+      "versionCode": 4,
+      "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "*修复了数据未能及时同步的问题\n*修复自动唤醒失败问题"
+        }
+      ],
       "canopus": {
         "abi": 2,
         "targets": [
@@ -34,9 +40,15 @@
       }
     },
     "xmb10p": {
-      "version": "1.0.0",
-      "file_name": "downloads/bc_notify-1.0.0（5）.canopus",
-      "versionCode": 1,
+      "version": "1.2.0",
+      "file_name": "downloads/bc_notify-1.2.0（3）.canopus",
+      "versionCode": 4,
+      "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "*修复了数据未能及时同步的问题\n*修复自动唤醒失败问题"
+        }
+      ],
       "canopus": {
         "abi": 2,
         "targets": [
@@ -46,5 +58,18 @@
       }
     }
   },
-  "ext": {}
+  "ext": {
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "resource",
+          "id": "canopus_manager"
+        },
+        {
+          "type": "resource",
+          "id": "com.naoh.bandclass.classschedule"
+        }
+      ]
+    }
+  }
 }
