@@ -22,13 +22,13 @@
   "links": [],
   "downloads": {
     "xmb9p": {
-      "version": "1.2.0",
-      "file_name": "downloads/bc_notify-1.2.0（3）.canopus",
-      "versionCode": 4,
+      "version": "1.2.1",
+      "file_name": "downloads/bc_notify-1.2.1.canopus",
+      "versionCode": 6,
       "updatelogs": [
         {
           "version": "1.2.0",
-          "content": "*修复了数据未能及时同步的问题\n*修复自动唤醒失败问题"
+          "content": "*修复了数据延迟读取的问题"
         }
       ],
       "canopus": {
@@ -40,13 +40,13 @@
       }
     },
     "xmb10p": {
-      "version": "1.2.0",
-      "file_name": "downloads/bc_notify-1.2.0（3）.canopus",
-      "versionCode": 4,
+      "version": "1.2.1",
+      "file_name": "downloads/bc_notify-1.2.1.canopus",
+      "versionCode": 6,
       "updatelogs": [
         {
           "version": "1.2.0",
-          "content": "*修复了数据未能及时同步的问题\n*修复自动唤醒失败问题"
+          "content": "*修复了数据延迟读取的问题"
         }
       ],
       "canopus": {
@@ -59,6 +59,11 @@
     }
   },
   "ext": {
+    "forceUpdate": {
+      "version": "1.2.1",
+      "strategy": "prompt",
+      "reason": "修复了数据延迟读取的视问题，强烈建议更新。"
+    },
     "bundledResources": {
       "recommended": [
         {
