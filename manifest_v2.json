@@ -22,10 +22,14 @@
   "links": [],
   "downloads": {
     "xmb9p": {
-      "version": "1.2.1",
-      "file_name": "downloads/bc_notify-1.2.1.canopus",
-      "versionCode": 6,
+      "version": "1.2.3",
+      "file_name": "downloads/bc_notify-1.2.3.canopus",
+      "versionCode": 8,
       "updatelogs": [
+        {
+          "version": "1.2.3",
+          "content": "修复10Pro无法获取模块文件桥数据的问题"
+        },
         {
           "version": "1.2.0",
           "content": "*修复了数据延迟读取的问题"
@@ -40,10 +44,14 @@
       }
     },
     "xmb10p": {
-      "version": "1.2.1",
-      "file_name": "downloads/bc_notify-1.2.1.canopus",
-      "versionCode": 6,
+      "version": "1.2.3",
+      "file_name": "downloads/bc_notify-1.2.3.canopus",
+      "versionCode": 8,
       "updatelogs": [
+        {
+          "version": "1.2.3",
+          "content": "修复10Pro无法获取模块文件桥数据的问题"
+        },
         {
           "version": "1.2.0",
           "content": "*修复了数据延迟读取的问题"
@@ -60,9 +68,9 @@
   },
   "ext": {
     "forceUpdate": {
-      "version": "1.2.1",
+      "version": "1.2.3",
       "strategy": "prompt",
-      "reason": "修复了数据延迟读取的视问题，强烈建议更新。"
+      "reason": "修复了10Pro独有问题：无法获取文件桥，强烈建议更新"
     },
     "bundledResources": {
       "recommended": [
