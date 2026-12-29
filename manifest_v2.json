@@ -22,9 +22,9 @@
   "links": [],
   "downloads": {
     "xmb9p": {
-      "version": "1.3.3",
-      "file_name": "downloads/bc_notify-1.3.3.canopus",
-      "versionCode": 12,
+      "version": "1.3.5",
+      "file_name": "downloads/bc_notify-1.3.5.canopus",
+      "versionCode": 14,
       "updatelogs": [
         {
           "version": "1.3.3",
@@ -56,9 +56,9 @@
       }
     },
     "xmb10p": {
-      "version": "1.3.3",
-      "file_name": "downloads/bc_notify-1.3.3.canopus",
-      "versionCode": 12,
+      "version": "1.3.5",
+      "file_name": "downloads/bc_notify-1.3.5.canopus",
+      "versionCode": 14,
       "updatelogs": [
         {
           "version": "1.3.3",
@@ -91,6 +91,11 @@
     }
   },
   "ext": {
+    "forceUpdate": {
+      "version": "1.3.5",
+      "strategy": "prompt",
+      "reason": "修复了10Pro频繁振动的问题"
+    },
     "bundledResources": {
       "recommended": [
         {
